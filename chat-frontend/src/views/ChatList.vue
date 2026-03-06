@@ -3,7 +3,7 @@
     <!-- 会话列表区域 -->
     <div class="chat-items">
       <!-- 模拟会话项 1 -->
-      <div class="chat-item active">
+      <router-link to="/chat/detail/1" class="chat-item active">
         <div class="chat-avatar">
           <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=user%20avatar%20portrait%20male&image_size=square" alt="张三" />
         </div>
@@ -14,10 +14,10 @@
           </div>
           <p class="chat-preview">挺好的，在忙项目</p>
         </div>
-      </div>
+      </router-link>
       
       <!-- 模拟会话项 2 -->
-      <div class="chat-item">
+      <router-link to="/chat/detail/2" class="chat-item">
         <div class="chat-avatar">
           <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=user%20avatar%20portrait%20female&image_size=square" alt="李四" />
         </div>
@@ -28,10 +28,10 @@
           </div>
           <p class="chat-preview">明天会议几点开始？</p>
         </div>
-      </div>
+      </router-link>
       
       <!-- 模拟会话项 3 -->
-      <div class="chat-item">
+      <router-link to="/chat/detail/3" class="chat-item">
         <div class="chat-avatar">
           <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=user%20avatar%20portrait%20group&image_size=square" alt="项目组" />
         </div>
@@ -42,7 +42,7 @@
           </div>
           <p class="chat-preview">[群消息] 王五: 进度报告已更新</p>
         </div>
-      </div>
+      </router-link>
     </div>
   </div>
 </template>
@@ -84,6 +84,8 @@ const createGroupChat = () => {
   border-radius: 8px;
   cursor: pointer;
   transition: background-color 0.2s;
+  text-decoration: none;
+  color: inherit;
 }
 
 .chat-item:hover {
